@@ -5,11 +5,22 @@
 
 Infraestrutura como código <br>
 
+0 - [Automate the configuration of Windows Server IaaS Virtual Machines](https://learn.microsoft.com/en-us/training/modules/automate-configuration-of-windows-server-iaas-virtual-machines/) <br>
 1 - [PowerShell DSC](https://docs.microsoft.com/pt-br/powershell/scripting/dsc/overview/decisionmaker?view=powershell-7) <br>
 2 - [Introdução ao Powershell DSC](https://www.bernardes.com.br/cursos/introducao-powershell-dsc/) <br>
 3 - [Learning Path: PowerShell: The Road to PowerShell DSC](https://www.udemy.com/course/learning-path-powershell-the-road-to-powershell-dsc/) <br>
 
 Associado a [Azure Automação](https://github.com/Wanderson304/Azure-Geral/wiki/7.0-Azure-Automa%C3%A7%C3%A3o) <br>
+
+**Powershell DSC Windows**
+
+[????]() <br>
+[????]() <br>
+
+**Powershell DSC Windows**
+
+[????]() <br>
+[????]() <br>
 
 **Outros**
 
